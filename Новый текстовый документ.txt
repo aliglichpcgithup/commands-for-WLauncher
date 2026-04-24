@@ -1,0 +1,5 @@
+# Очистить все лишние пакеты (если хотите)
+python -m pip uninstall -y altgraph annotated-doc annotated-types anyio arrow bcrypt binaryornot certifi cffi chardet charset-normalizer click colorama cookiecutter cryptography customtkinter darkdetect distro docutils fastapi filetype flet flet-cli flet-desktop google-ai-generativelanguage google-api-core google-api-python-client google-auth google-auth-httplib2 google-generativeai googleapis-common-protos grpcio grpcio-status h11 httpcore httplib2 httpx idna Jinja2 jiter Kivy kivy_deps.angle kivy_deps.glew kivy_deps.sdl2 Kivy-Garden kivymd markdown-it-py MarkupSafe mdurl msgpack numpy oauthlib openai opencv-python packaging passlib pefile pillow pip plyer proto-plus protobuf pyasn1 pyasn1_modules PyAudio pycparser pydantic pydantic_core pygame Pygments pyinstaller pyinstaller-hooks-contrib pyparsing pypiwin32 qrcode repath requests rich setuptools six sniffio starlette text-unidecode tqdm typing_extensions typing-inspection tzdata uritemplate urllib3 uvicorn watchdog websocket-client websockets wheel win10toast
+
+# Установить только нужные
+python -m pip install PyQt6 minecraft-launcher-lib
